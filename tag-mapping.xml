@@ -113,6 +113,7 @@
 
 		<osm-tag key="historic" value="memorial" zoom-appear="16" />
 		<osm-tag key="historic" value="monument" zoom-appear="16" />
+		<osm-tag key="historic" value="tomb" zoom-appear="16" />
 		<osm-tag key="historic" value="wayside_cross" zoom-appear="16" />
 		<osm-tag key="historic" value="wayside_shrine" zoom-appear="16" />
 		<osm-tag key="historic" value="ruins" zoom-appear="12" />
